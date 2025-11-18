@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.5,
+          -12.9
+        ]
+      },
+      "properties": {
+        "nome": "Salvador",
+        "estado": "Bahia",
+        "populacao": 2900000,
+        "tipo": "capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.4,
+          -13.0
+        ]
+      },
+      "properties": {
+        "nome": "Lauro de Freitas",
+        "estado": "Bahia",
+        "populacao": 200000,
+        "tipo": "cidade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -38.6,
+              -12.8
+            ],
+            [
+              -38.3,
+              -12.8
+            ],
+            [
+              -38.3,
+              -13.1
+            ],
+            [
+              -38.6,
+              -13.1
+            ],
+            [
+              -38.6,
+              -12.8
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "nome": "Região Metropolitana",
+        "estado": "Bahia",
+        "area_km2": 2000,
+        "tipo": "regiao"
+      }
+    }
+  ]
+}

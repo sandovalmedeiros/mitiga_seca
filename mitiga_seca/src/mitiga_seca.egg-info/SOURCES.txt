@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/mitiga_seca/__init__.py
+src/mitiga_seca/generate_token.py
+src/mitiga_seca/teste.py
+src/mitiga_seca.egg-info/PKG-INFO
+src/mitiga_seca.egg-info/SOURCES.txt
+src/mitiga_seca.egg-info/dependency_links.txt
+src/mitiga_seca.egg-info/requires.txt
+src/mitiga_seca.egg-info/top_level.txt

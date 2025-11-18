@@ -1,0 +1,5 @@
+crewai>=0.121.1
+crewai-tools>=0.46.0
+onnxruntime>=1.22.0
+python-dotenv>=1.1.0
+requests>=2.32.3
